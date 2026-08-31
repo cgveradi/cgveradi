@@ -12,9 +12,8 @@
 
 ## Business context meets data.
 
-I am a data-driven operations and financial analyst with **6+ years of experience** across healthcare and financial services in Spain and Colombia. I turn fragmented operational data into reporting that supports clear leadership decisions.
-
-Building and owning BI reporting has been central to every role—from Excel-based financial models and ERP data to SQL Server, Power BI semantic models, DAX, and executive dashboards. My background in **Communication and Business**, strengthened through an **MBA**, helps me connect the numbers to the decision behind them.
+I came up through operations and finance, where data problems are rarely abstract. They show up as time lost, numbers people cannot  reconcile, and decisions made without a dependable view of the business.
+That  experience led me deeper into analytics engineering, automation, and  software. My background in communication and business helps me move  between the technical details and the people who need to act on them.
 
 Since 2026, I run **[Miritai](https://miritai.com)**, my own data and automation practice for small businesses — scoping engagements, building reporting dashboards, and automating workflows end to end.
 
