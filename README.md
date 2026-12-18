@@ -39,7 +39,7 @@ Both projects reflect my interest in end-to-end digital delivery: content archit
 
 ## Core capabilities
 
-### Digital platforms & content
+### Webmaster · Digital platforms & multimedia content
 
 - Hands-on web management and content architecture using **WordPress** and **Sanity**, including content publishing and CMS administration.
 - HTML, CSS, JavaScript, TypeScript, React, Next.js and GitHub.
@@ -127,7 +127,7 @@ Ambos proyectos reflejan mi enfoque integral de las soluciones digitales: arquit
 
 ### Competencias principales
 
-#### Plataformas digitales y contenidos
+#### Webmaster · Gestión de plataformas digitales y contenido multimedia
 
 - Experiencia práctica en gestión web y arquitectura de contenidos con **WordPress** y **Sanity**, incluida la publicación y administración de CMS.
 - HTML, CSS, JavaScript, TypeScript, React, Next.js y GitHub.
