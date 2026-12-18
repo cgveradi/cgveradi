@@ -39,7 +39,7 @@ Both projects reflect my interest in end-to-end digital delivery: content archit
 
 ### Digital platforms & content
 
-- Web management, content architecture and CMS workflows (WordPress, Sanity).
+- Hands-on web management and content architecture using **WordPress** and **Sanity**, including content publishing and CMS administration.
 - HTML, CSS, JavaScript, TypeScript, React, Next.js and GitHub.
 - Domains, hosting, deployment, multilingual content and SEO fundamentals.
 - Digital analytics (Google Analytics), engagement analysis and reporting.
@@ -74,7 +74,7 @@ Hands-on projects involving data pipelines, dimensional modelling, SQL transform
 
 I am developing towards digital transformation and solution delivery roles, connecting business strategy with technology rather than focusing on a single stack.
 
-- **Digital experience & governance:** accessible web services, WCAG principles, CMS governance and digital content management; expanding familiarity with Drupal.
+- **Digital experience & governance:** accessible web services, WCAG principles, CMS governance and digital content management.
 - **Applied AI & automation:** identifying valuable use cases, designing workflows and measuring outcomes.
 - **Data platforms:** Microsoft Fabric and Databricks fundamentals, alongside practical analytics engineering and BI.
 - **Delivery & leadership:** aligning stakeholders, coordinating technical teams, and translating business requirements into delivery priorities.
